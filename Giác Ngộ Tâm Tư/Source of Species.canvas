@@ -1,0 +1,42 @@
+{
+	"nodes":[
+		{"id":"57299831c60d04ee","type":"text","text":"<center>Mẹ ơi con từ mô ra vậy mẹ?</center>","x":-72,"y":-205,"width":250,"height":50,"color":"#8f3232"},
+		{"id":"431001a74b716b79","type":"text","text":"<center>Con sinh ra từ bố mẹ mà ra đó con</center>","x":-72,"y":-66,"width":250,"height":60,"color":"2"},
+		{"id":"423b374aeb522f59","type":"text","text":"<center>Ông bà</center>","x":-72,"y":-300,"width":250,"height":60,"color":"#ff0000"},
+		{"id":"dc619caad8207a18","type":"text","text":"<center>Ông cố/bà cố</center>","x":-72,"y":-440,"width":250,"height":60,"color":"#640707"},
+		{"id":"b5f0d0c1ced7ef22","type":"text","text":"<center>Tổ Tiên</center>","x":-72,"y":-560,"width":250,"height":60,"color":"#300303"},
+		{"id":"bb1aa5b22d777555","x":-72,"y":-680,"width":250,"height":60,"color":"#0e0101","type":"text","text":"<center>???</center>"},
+		{"id":"aaaa469bc3a2ce1a","x":299,"y":-561,"width":250,"height":60,"color":"3","type":"text","text":"<center>Gia Phả</center>"},
+		{"id":"597495090389958c","x":620,"y":-650,"width":293,"height":66,"color":"6","type":"text","text":"<center>Lưu Thắng check var tổ tiên 10 đời pick random cũng trúng con vua</center>"},
+		{"id":"95db4f1d4d948ff5","x":642,"y":-530,"width":250,"height":60,"color":"#694983","type":"text","text":"Vậy thì chúng ta trên thế giới này ai cũng là con của vua?"},
+		{"id":"f226999db7e2ae18","x":632,"y":-380,"width":271,"height":80,"color":"#30123a","type":"text","text":"Vì nếu tính x100 đời lên từ 2! lũy thừa thì sẽ có \\(1,27 \\times 10^{30}\\)."},
+		{"id":"913d18f58282dd82","x":360,"y":-66,"width":250,"height":60,"color":"2","type":"text","text":"<center>Giống bố, giống mẹ, ông bà,..</center>"},
+		{"id":"b731b5f8f8cea0a9","x":360,"y":120,"width":250,"height":60,"type":"text","text":"Thứ gì được truyền?\nKhuôn mặt?Trí óc?..."},
+		{"id":"81b3319bb8894c57","x":360,"y":280,"width":250,"height":60,"color":"#55825a","type":"text","text":"<center>Cây Lúa?Đột biến?Ngon?Chọn?</center>"},
+		{"id":"552d083f702f7988","x":355,"y":460,"width":260,"height":80,"color":"4","type":"text","text":"Chọn xong gieo mầm cây lỗi đó, cây cũ ko hiệu quả không trồng."},
+		{"id":"dca16f733cf5da94","x":-460,"y":-704,"width":295,"height":109,"color":"#fff7e0","type":"text","text":"<center>Con người thực sự hiện tại quá hoàn hảo khi đôi mắt, đôi tay,chân và trí tuệ được sinh ra và lĩnh hội một cách phức tạp và tỉ mĩ</center>"},
+		{"id":"e9e3fd92ec09d4d8","x":-840,"y":-704,"width":278,"height":109,"color":"#000000","type":"text","text":"<center>Chắc chắn nó phải thông qua quá trình nào đó chứ không phải tự nhiên mà có.</center>"},
+		{"id":"5e7468cfba6b70ec","x":-825,"y":-493,"width":245,"height":93,"color":"#004cff","type":"text","text":"<center>Vậy không tự nhiên mà có thì cái gì biến con người như hiện tại?</center>"},
+		{"id":"eb15f3002e0d387a","x":-837,"y":-270,"width":270,"height":110,"color":"5","type":"text","text":"<center>\"Sự đói kém, dịch bệnh, thiếu thốn về vật chất khiến con người phải thích nghi và thay đổi\"</center>"},
+		{"id":"a25c0b244063cc45","x":-962,"y":-60,"width":250,"height":60,"type":"text","text":"Con vượn trên cây?"}
+	],
+	"edges":[
+		{"id":"984e32e522f58928","fromNode":"57299831c60d04ee","fromSide":"bottom","toNode":"431001a74b716b79","toSide":"top"},
+		{"id":"efe09c42f0769f24","fromNode":"423b374aeb522f59","fromSide":"top","toNode":"dc619caad8207a18","toSide":"bottom"},
+		{"id":"7d9f048d1b061273","fromNode":"dc619caad8207a18","fromSide":"top","toNode":"b5f0d0c1ced7ef22","toSide":"bottom"},
+		{"id":"d64adda58cc34718","fromNode":"57299831c60d04ee","fromSide":"top","toNode":"423b374aeb522f59","toSide":"bottom"},
+		{"id":"ce3a1f18b6f9d234","fromNode":"b5f0d0c1ced7ef22","fromSide":"top","toNode":"bb1aa5b22d777555","toSide":"bottom"},
+		{"id":"00d104fdf6e8e6c1","fromNode":"b5f0d0c1ced7ef22","fromSide":"right","toNode":"aaaa469bc3a2ce1a","toSide":"left"},
+		{"id":"4f96760e4366e495","fromNode":"aaaa469bc3a2ce1a","fromSide":"right","toNode":"597495090389958c","toSide":"left"},
+		{"id":"95ccb3ff08b200c4","fromNode":"597495090389958c","fromSide":"bottom","toNode":"95db4f1d4d948ff5","toSide":"top"},
+		{"id":"b8042b8cf36f3809","fromNode":"95db4f1d4d948ff5","fromSide":"bottom","toNode":"f226999db7e2ae18","toSide":"top"},
+		{"id":"0e99575717f8a926","fromNode":"431001a74b716b79","fromSide":"right","toNode":"913d18f58282dd82","toSide":"left"},
+		{"id":"ac0356f7f162f4c9","fromNode":"913d18f58282dd82","fromSide":"bottom","toNode":"b731b5f8f8cea0a9","toSide":"top"},
+		{"id":"c29d36c322791f23","fromNode":"b731b5f8f8cea0a9","fromSide":"bottom","toNode":"81b3319bb8894c57","toSide":"top"},
+		{"id":"9de0992f0c417467","fromNode":"81b3319bb8894c57","fromSide":"bottom","toNode":"552d083f702f7988","toSide":"top"},
+		{"id":"eba7489bc07d2cbd","fromNode":"dca16f733cf5da94","fromSide":"right","toNode":"bb1aa5b22d777555","toSide":"left"},
+		{"id":"752ed4861dee3265","fromNode":"dca16f733cf5da94","fromSide":"left","toNode":"e9e3fd92ec09d4d8","toSide":"right"},
+		{"id":"be2f8e72d076bf67","fromNode":"e9e3fd92ec09d4d8","fromSide":"bottom","toNode":"5e7468cfba6b70ec","toSide":"top"},
+		{"id":"5fc3005fad2f8f96","fromNode":"eb15f3002e0d387a","fromSide":"top","toNode":"5e7468cfba6b70ec","toSide":"bottom"}
+	]
+}

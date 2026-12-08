@@ -1,0 +1,1 @@
+Trả lời cho câu hỏi: Khi bản thân làm ra một sản phẩm có sự góp sức của trí tuệ nhân tạo AI (bài viết, code, phần mềm,...) thì bản thân người viết có phát sinh quyền tác giả hay không?
