@@ -17,4 +17,9 @@ Không vòng vo nữa mình sẽ bắt đầu câu chuyện hôm tháng nay ngay
 ### Chương 1: Lương Đi Tù.
 Nghe cái tên chương là biết là chúng ta phải đối mặt với vấn đề lớn thế nào rồi Đức nhỉ?
 
-Vào ngày 30/11/2026 vào 1h26' Công an ngập tới nha 
+Vào ngày 30/11/2026 vào 1h26' Công an ngập tới nhà bắt lấy Lương đi.
+Lương đang hút điều thuốc như thường lệ nhưng mà khác ở chỗ là có người tới dắt ông đi.
+Có vẻ bản thân mình lúc đấy chỉ biết Lương bị bắt vì ma túy thôi.
+Nhưng mà sự việc tình tiết là như thế này.
+L và đám bạn tối ngày 29/11 đang chơi đá với nhau tại nhà Thắng (Cậu) sau hồi nhà Cậu Chung.
+Lương mệt quá nên xin về sớm đi ngủ, ăn cơm sinh hoạt như bình thường.
