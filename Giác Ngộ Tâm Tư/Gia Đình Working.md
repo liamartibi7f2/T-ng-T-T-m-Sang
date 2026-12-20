@@ -30,3 +30,7 @@ Nhưng mình nghĩ nữa "Bố mẹ không biết bố mẹ nên bắt đầu t�
 
 Đó là ý kiến của chính cá nhân mình.
 Cái tư duy, cái mindset của bố mẹ nó vẫn còn đấy nên mình nghĩ việc lặp lại thì nó vẫn có hiệu quả nhưng về lâu dài thì nó sẽ phản tác dụng.
+Nên việc ở đây là chúng ta tập trung vào kết quả hơn là những việc chúng ta tập trung để duy trì mà không hề mang lại kết quả nào.
+Nên ở đây mình có một đề nghị là mẹ là những options cho mẹ gồm:
++ Bán cháo
+- 
