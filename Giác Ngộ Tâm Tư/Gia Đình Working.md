@@ -16,3 +16,7 @@ Cũng như kéo theo nhiều hệ lụy khác liên quan tới hoàn cảnh ở 
 Có NHÂN ắt sẽ có QUẢ.
 Nhân vừa là con người vừa là nguyên nhân, nguồn gốc của Quả trong từ kết quả.
 Mình sẽ không đào sâu vào nghiên cứu về vấn đề này mà mình chỉ dừng lại để tập trung vào kết quả của chính bản thân mình 80/20.
+
+Nguyên tắc của Trần Đức Anh: Nói thẳng thắn -> Kể khổ gia đình, anh Phúc -> Đưa ra giải pháp -> Từng bước nhỏ.
+Mình sẽ phân tích nó ra:
+Đầu tiên, Nói thẳng thắn -> Thực sự nói 
