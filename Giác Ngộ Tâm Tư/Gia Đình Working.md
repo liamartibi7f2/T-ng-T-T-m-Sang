@@ -25,4 +25,8 @@ Mình nghĩ cái gì đó khi một ai đó thực sự hiểu nhau là họ ch�
 Có thực sự là gia đình mình hiện tại đang không hiểu nhau không?
 Nên bảo là cần sự lặp đi lặp lại?
 Mình cũng thực sự không biết nói sao nữa...
+Nhưng mà mình nghĩ bố mẹ cũng đã hiểu được rằng "Bố mẹ biết hoàn cảnh gia đình, bố mẹ biết rằng bố mẹ cần hành động vì gia đình vì con..."
+Nhưng mình nghĩ nữa "Bố mẹ không biết bố mẹ nên bắt đầu từ đâu cả?"
 
+Đó là ý kiến của chính cá nhân mình.
+Cái tư duy, cái mindset của bố mẹ nó vẫn còn đấy nên mình nghĩ việc lặp lại thì nó vẫn có hiệu quả nhưng về lâu dài thì nó sẽ phản tác dụng.
