@@ -19,4 +19,10 @@ Mình sẽ không đào sâu vào nghiên cứu về vấn đề này mà mình 
 
 Nguyên tắc của Trần Đức Anh: Nói thẳng thắn -> Kể khổ gia đình, anh Phúc -> Đưa ra giải pháp -> Từng bước nhỏ.
 Mình sẽ phân tích nó ra:
-Đầu tiên, Nói thẳng thắn -> Thực sự nói 
+Đầu tiên, Nói thẳng thắn -> Thực sự cứ nghĩ thì bản thân gia đình mình đã nói thẳng thắn với nhau cũng nhiều lần chứ đâu ít lần đâu?
+Nhất là với anh Phúc anh ấy đã nói với bố mẹ rất nhiều lần rồi chứ đâu phải là lần một?
+Mình nghĩ cái gì đó khi một ai đó thực sự hiểu nhau là họ chỉ cần nghe một lần, hai lần đã thực sự hiểu nhưng đây tại sao sử dụng phương pháp lặp đi lặp lại?
+Có thực sự là gia đình mình hiện tại đang không hiểu nhau không?
+Nên bảo là cần sự lặp đi lặp lại?
+Mình cũng thực sự không biết nói sao nữa...
+
