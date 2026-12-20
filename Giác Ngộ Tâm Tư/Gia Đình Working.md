@@ -33,4 +33,6 @@ Cái tư duy, cái mindset của bố mẹ nó vẫn còn đấy nên mình ngh�
 Nên việc ở đây là chúng ta tập trung vào kết quả hơn là những việc chúng ta tập trung để duy trì mà không hề mang lại kết quả nào.
 Nên ở đây mình có một đề nghị là mẹ là những options cho mẹ gồm:
 + Bán cháo
-- 
+- Mổ cá
+- Làm xe hàng đẩy đi bán
+Được rồi mình sẽ triển khai.
