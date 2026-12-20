@@ -20,4 +20,12 @@ Nó chặn các cổng để truyền vào dây thần kinh natri không vào đ
 Như là thuốc gây tê liệt cũng vậy.
 Natri ko truyền tới tim, không truyền tới não thì lại lại suy hô hấp, tê liệt cơ bắp và các dây thần kinh khác nên dễ chết.
 
-![[Pasted image 20261220100346.png
+![[Pasted image 20261220100346.png]]
+
+Đường -> energy
+Muối -> Battery
+
+![[Pasted image 20261220101317.png]]
+
+Hôm nay, ăn nhiều muối đến mức nào thì "Thận" hoạt động và lấy từng đấy thôi.
+Còn lại thận lộc hết.
