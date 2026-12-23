@@ -8,4 +8,10 @@ Từ 47 Nguyễn Đức Cảnh lên cầu Vĩnh Tuy phóng như điên như ng�
 Nó mang lại cảm giác thực sự áp lực nhưng mà cũng như là cảm giác mới lạ.
 Khiến cho mình nao núng hơn đi phầnn nào.
 Gần 6km nữa là tới chỗ của PhD nhưng mà bọn mình trước mắt phóng 65km/h để xuống dóc cầu nhưng mà trong khoảng khắc đó thì có một người phụ nữ mang bầu xuất hiện về phía trước.
-Thh
+Thế là bọn mình cố gắng né đến mức mà xe bay ngược vạc từ tư thế đi thẳng thì xe bẻ công đi kiểu ngang drip phanh xe lại.
+Cảm giác lúc đó mọi không gian, gió, âm thanh và những thứ khác trở nên mờ tịt hơn bao giờ hết.
+Không phải là do bản thân mình bị thương nặng gì cả mà trong ngay chính khoảng khắc đó bản thân mình nghĩ tới việc cái chết của người khác, gia đình mình, đền tiền, hỏng xe,...
+Mọi thứ trôi qua rất nhanh và bản thân mình thực sự cũng suy nghĩ rất nhanh trong khoảng khắc điên rồ đó.
+Cảm giác thật kỳ lạ làm sao.
+Bà kia là đang mang bầu thai kỳ cũng như đi xe điện thì xe điện bị xe mình đâm nhưng cháo chó nát ở phần bình xe điện nhưng may quá ông bà phù hộ là không ai bị sao hết.
+Chỉ là mình và H bị thương một chút thôi còn lại thì an toàn cả.
