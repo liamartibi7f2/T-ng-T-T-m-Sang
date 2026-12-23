@@ -15,3 +15,6 @@ Mọi thứ trôi qua rất nhanh và bản thân mình thực sự cũng suy ng
 Cảm giác thật kỳ lạ làm sao.
 Bà kia là đang mang bầu thai kỳ cũng như đi xe điện thì xe điện bị xe mình đâm nhưng cháo chó nát ở phần bình xe điện nhưng may quá ông bà phù hộ là không ai bị sao hết.
 Chỉ là mình và H bị thương một chút thôi còn lại thì an toàn cả.
+Sự may mắn ngày hôm nay thật là thực sự kỳ diệu gần như là ông bà đang đứng ra bảo hộ cho bọn mình vậy đó.
+Haiz.
+May cũng không phải bồi thường cai
