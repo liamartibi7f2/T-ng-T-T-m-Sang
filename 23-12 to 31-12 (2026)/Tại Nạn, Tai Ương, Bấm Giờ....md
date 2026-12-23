@@ -1,0 +1,11 @@
+Well, hôm nay thật là closely.
+Khi mình và Hưng đã bị tai nạn.
+Trong một khoảng khắc bản thân mình cũng nghĩ đi nhanh thế này kiểu thì kiểu gì cũng có một ngày không hay sẽ xảy ra.
+Và nó thực sự đã xảy ra và khiến cho bản thân và Hưng cũng bị tai nạn nhưng thần may mắn cũng thực sự đứng về phía mình ngay lúc đó.
+Cụ thể là: Khi mình và Hưng, chọn cách xuất phát đi từ sáng sớm để đi thăm nhà Phương Hữu Dưỡng nhưng có lẽ đó là lựa chọn tốt nhưng mà người đi có lẽ không tốt lắm.
+Bọn mình xuất phát từ 6h sáng để chuẩn bị đi cho kịp giờ lăm bọn họ tới công ty PhD.
+Từ 47 Nguyễn Đức Cảnh lên cầu Vĩnh Tuy phóng như điên như ngộ 98km/h má điên thật nó cảm giác như bay hết cả người hú hồn hú vía nhưng may bản thân mình cũng đã phần nào quen được cảm giác ấy.
+Nó mang lại cảm giác thực sự áp lực nhưng mà cũng như là cảm giác mới lạ.
+Khiến cho mình nao núng hơn đi phầnn nào.
+Gần 6km nữa là tới chỗ của PhD nhưng mà bọn mình trước mắt phóng 65km/h để xuống dóc cầu nhưng mà trong khoảng khắc đó thì có một người phụ nữ mang bầu xuất hiện về phía trước.
+Thh
