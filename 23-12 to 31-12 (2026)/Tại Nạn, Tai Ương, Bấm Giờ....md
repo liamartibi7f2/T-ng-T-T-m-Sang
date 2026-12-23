@@ -17,4 +17,9 @@ Bà kia là đang mang bầu thai kỳ cũng như đi xe điện thì xe điện
 Chỉ là mình và H bị thương một chút thôi còn lại thì an toàn cả.
 Sự may mắn ngày hôm nay thật là thực sự kỳ diệu gần như là ông bà đang đứng ra bảo hộ cho bọn mình vậy đó.
 Haiz.
-May cũng không phải bồi thường cai
+May cũng không phải bồi thường cái gì chỉ là bản thân mình mất tiền cho việc sửa màn hình điện thoại cũng như là hỏng xe đôi chút thôi.
+Mình thề không bao giờ đi kiểu bấm giờ nữa.
+Rách việc vkl.
+Kết.
+Cảm ơn H cho mình cảm giác thực sự kỳ lạ và cảm giác thực sự sợ hãi giết một ai đó thực sự.
+Mặc dù lần trước mình tông người ta bị tai nạn rồi.
