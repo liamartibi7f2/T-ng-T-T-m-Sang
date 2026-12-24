@@ -6,4 +6,5 @@ Nhưng nói chung nó cũng có hiệu quả thật đấy.
 Mong muốn cảm giác lấy lại cảm giác đó vân đang sôi động trong chính bản thân mình ngay bây giờ.
 Vậy thì còn đợi gì khi kỳ tới thì mình sẽ tập trung rèn luyện nó trở nên tốt hơn.
 
-Mình chỉ hiện tại mong muốn bản thân có the
+Mình chỉ hiện tại mong muốn bản thân có thể lấy lại được nhưng gì bản thân đã không cố rèn luyện cho nó mất đi.
+Vì hơn hết những kỹ năng đó thực sự rất cần thiết trong việc phát triển bản thân trở thành con người mà bản thân thực sự mong muốn trở thành trong tương lai chính thức là một luật sư.
