@@ -8,3 +8,10 @@ Cái gì đi cao quá trong một dặm thì thường dễ ngã hơn so với n
 Nói chung cũng tuyệt vời phết.
 Bản thân mình đã từng khao khát và vươn xa tới mức nào khi bản thân thực sự không sợ gì cả mà cứ tiến lên chỉ làm, làm, làm và làm sao để có thể đạt được những điều khó mà có ai nghĩ tới được.
 Cho tới tận bây giờ bản thân mình cũng khán phục bản thân với việc kích thích tư duy phát triển cho bộ não hoạt động đưa ra đáp án, câu hỏi cũng như là những tình huống giả định logic để phân tích và thực sự hiểu được những gì mà thầy cô nói.
+
+Mình thì không phải là người đặc biệt hay là người tài năng giỏi gì chỉ là bản thân mình chỉ là biết cách tìm tòi và khám phá tốt hơn những người khác chút thôi.
+Chứ những người khác mà bỏ thời gian ra học thì mình khẳng định họ hoàn toàn có thể vượt mặt mình một cách dễ dàng.
+Nên mình phải rèn luyện đúc kết tư duy của mình đột phá hơn nữa Đức ạ.
+Mình đi một mình không phải là mình sợ mà mình đi một mình bởi vì mình phải làm vậy để bản thân có được cái mà người ta thèm cái mà người ta thực sự mong muốn.
+Cảm ơn Đức
+Kết.
