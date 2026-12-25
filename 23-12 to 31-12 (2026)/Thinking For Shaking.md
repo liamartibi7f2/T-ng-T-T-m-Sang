@@ -31,3 +31,10 @@ So với những gì mình đã làm thì không có gì phải sợ cả.
 Bản thân mình đứng trên bậc hát đấy đó.
 Mình làm điều điên thực sự.
 
+Làm đi, ngã đi, khi ngã xong thì đứng dậy tiếp tục cuộc hành trình của bản thân.
+Bản thân mình đã từng hứa bản thân 3 Quotes là:
++) Điều không thực tế dễ hơn điều thực tế.
++) Khi bản thân thực sự mong muốn điều gì thì cả vũ trụ sẽ nâng lấy bạn.
++) Suy nghĩ ngược lại đôi khi là chìa khóa.
+
+KẾT.
