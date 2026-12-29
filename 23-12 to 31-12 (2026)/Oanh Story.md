@@ -6,4 +6,9 @@ Khi nhắn với gặp ngoài đời thực sự thì trong chat Oanh cười nh
 Oanh là một cô gái Nghệ An Oanh đã chia tay một người ở khoa CNTT ở HUBT mà dì nó dạy khoa CNTT thì nó gặp người yêu cũ của nó tại đấy.
 
 Có lẽ bản thân không cần biết nhiều đâu cũng hiểu nó là người thế nào rồi.
-Quan trọng ở đây là.
+Quan trọng ở đây là mình học được Oanh khá nhiều thứ về một cảm giác thì đó là lạ.
+
+Mình cảm thấy Oanh cần thực sự cố gắng hơn nữa.
+Mình không biết mình có thể với nó cùng nhau tốt hơn nữa không.
+Vì bản thân mình thực sự cần người bạn thực sự là con gái để bản thân mình có thể thực sự trò chuyện và hiểu con gái hơn qua nó.
+Nó giúp mình nhân ra rất nhiều điều thú vị.
