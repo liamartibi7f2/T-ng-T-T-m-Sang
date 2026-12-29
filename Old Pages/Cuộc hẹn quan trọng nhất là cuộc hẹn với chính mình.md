@@ -1,0 +1,3 @@
+# Hãy hiểu mình đã rồi mới nghĩ tới NETWORKING.
+
+Yooooooooooo.Là đó đấy bạn tôi hiểu bản thân chưa?Chưa hiểu lắm đúng chứ đúng vậy tôi vẫn chưa hiểu vậy journal nhé để tôi sắm vài cuốn journal là tuyệt cú mèo luôn á viết những gì mình muốn viết những gì mình nghĩ đó là quy tắc của thiên tài viết cho bản thân của quá khứ viêt cho bản thân của hiện tại hoặc viết cho tương lai đều được để mấy năm sau đọc lại mày thấy bản thân thay đổi hoặc như thế nào nghe thú vị lắm phải không? hêhe chắc chắn rồi còn đợi gì nữa mà bắt tay vào hiểu bản thân đi nào (29/9/2025)

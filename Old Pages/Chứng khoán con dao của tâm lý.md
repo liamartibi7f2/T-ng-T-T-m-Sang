@@ -1,0 +1,17 @@
+# "Số tiền tan biến là do đâu?"
+
+Haiz hôm nay tôi ngồi ở đây để có thể kể ra và nói được tâm tư thực sự của bản thân về sự tham lam của chính bản thân.Thực sự đó là một cái gì đó thực sự khó nói vì tôi thực sự chưa thâm sâu về nó mà đã dóc hết như một cái bẫy đây là một bài học đắt giá dù tôi có chết tôi nghĩ tôi cũng không thể nào quên được ngày hôm qua (25/9/2025).
+
+> **"Món mồi dễ ăn béo bỗ trước mắt"**
+
+- Ngày 23/9 tôi quyết định quay lại thị trường quyết định thử vốn khởi xuất là 10 đô tôi cũng chả có kỳ vọng gì nhiều vơi số vốn nỏ người ta thường nói là rất khó để lên lại được số tiền lớn hơn vì bình thường chơi chứng khoán đòi hỏi số vốn tầm 100-300 đô nếu muốn chơi nghiêm túc và kiếm lời thực sự và lúc đó chắc chắn tôi nghĩ tôi đã sai tôi nghĩ ngay từ đầu rồi.Tôi xem Aura vàng đoán giá và tôi vào lệnh mua luôn hôm đó tôi vào lệnh thì thị trường lên giá thật tôi thực sự không ngờ nó lại lên nhanh như vậy thật bất ngờ.(Khoảng 100 đô kiếm đc) và tôi à nó sẽ là món phụ giúp mình kiếm tiền đóng học phí các kiểu và các khoảng tiền lớn hơn trong tương lai.Và thế là tôi tiếp tục đầu tư kiếm lời nhanh hơn bằng cách scalping ( short trade ) để có thể kiếm nhiều thu nhập nhanh hơn.Nhưng tôi biết rằng cái này của tôi chơi không khác gì "tài xỉu" cả vì tôi không có khả năng quản lí vốn cũng không có tâm lý giao dịch vẫng chắc điều tôi gần nói tới đây
+    
+
+> **"Hàng nhát dao tâm lý chí mạng"**
+
+- Cái tựa đề đã nói lên tất cả nhỉ?Chỉ vì lòng tham 90% lấn án phần 10% người mà tôi đã đâm đầu như điên vào nó.Đúng ngày 24/9 tôi lỗ thực sự làn đầu tiên và lần tiếp theo cũng lỗ tài khoản nhanh chóng bay hơi nhưng tôi bảo nghĩ "Không sao còn tiền trong ví mà lúc đó mình cần 10 đô là lên tận 100 đô thì này là cái gì" Nhưng càng chơi thì càng biết ai thắng ai thua thực sự đấy.Bài học này thực sự rất đắt có thể nói nó tốn cho tôi tận 500k để có thể nhận lại được bài học này dù trước đó tôi kiếm tới có lẽ tận 6 7 triệu thực sự nhưng mà trong khoảng khắc đó tôi vẫn không thể dời mắt khỏi thị trường ( Xauusd gold ) tôi vẫn bỏ 10 mất đi rổi bỏ lại bỏ đi bỏ lại tận 5 6 lần mỗi lần mất là mỗi cần cay cú càng muốn chơi thêm nữa bỏ thêm nữa để gỡ tiền haiz đúng là _" Lòng tham ~~chó~~ khó nhai mà "._Nói thật tôi thực sự thức trắng đêm vì nó bắt đầu từ sáng dậy lúc 8 9h để xem tin tức lại ngồi vào bàn xem thị trường vàng chuyển động nó tạo ra một áp lực vô hình muốn gỡ vốn , FoMo không muốn bỏ lỡ cơ hội kiếm tiền mà càng bỏ tiền vào thì càng lỗ.Tôi biết chứ tôi thực sự đã rơi vào cái bẫy tâm lý của thị trường , đó thực sự là một bài học đắt giá để tôi có thể rút kinh nghiệm.Có những lúc tôi thức tận 4h sáng để xem thị trường kiếm tích lũy lại vốn lời.Nhưng hôm sau vẫn lỗ, nó thực sự là chuỗi ngày ác mộng kinh hoàng nhất trong đời tôi chỉ biết ăn xong rồi nhìn biểu đồ trong thể tập trung vào việc học hoàn toàn được toàn bị sao nhãng.Đau lắm chứ tôi thấy một ngày của tôi trở nên lạ lùng vừa dài lại vừa ngắn vì tôi chỉ nhìn biểu đồ thôi đã hết một ngày rồi có khi thì nhìn tập trung học cũng không được.
+    
+
+> **"Chỉ còn đúng cái nịt"**
+
+Đúng như bạn thấy tưa đề đấy còn mỗi cái củ nợ thôi má skibidi quá không biết bữa sau bản thân đọc lại sẽ thấy như thế nào xấu hổ vl =))) Đức ơi.Dù sao thì đó cũng là một bài học đắt giá khác mà hành trình năm nhất này tôi sẽ kể lại con đường hành trình của riêng tôi cho từng năm ở đây.Dù có áp lực thế nào thì tôi vẫn sẽ ghi vì ghi là "Để trưởng thành"
