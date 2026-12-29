@@ -11,4 +11,12 @@ Quan trọng ở đây là mình học được Oanh khá nhiều thứ về m�
 Mình cảm thấy Oanh cần thực sự cố gắng hơn nữa.
 Mình không biết mình có thể với nó cùng nhau tốt hơn nữa không.
 Vì bản thân mình thực sự cần người bạn thực sự là con gái để bản thân mình có thể thực sự trò chuyện và hiểu con gái hơn qua nó.
-Nó giúp mình nhân ra rất nhiều điều thú vị.
+Nó giúp mình nhận ra rất nhiều điều thú vị.
+Thật ra có một người bạn là nữ thực sự là không phải điều gì quá tệ đâu...
+Cuối cùng bản thân mình cũng có một người bạn là nữ rồi vui quá.
+Thay vì chỉ là tư duy chỉ là quen con gái đồng nghĩa với với việc nhau là không ổn và theo khuôn mẫu.
+
+Cảm ơn Oanh nhiều vì đã có thể làm bạn với mình.
+Thay vì nghĩ con gái chỉ là đối tượng yêu thì chúng ta vẫn có thể nghĩ họ là những người bạn tốt của bản thân có thể build up mà.
+Nhưng mình chỉ hy vọng mối quan hệ không bị tan vỡ chỉ vì nảy sinh tình cảm.
+Mình không muốn 2 bên như thế đâu nhưng nếu điều đó xảy ra với mình hoặc Oanh thì mình vẫn cố kiềm lại vì mình mục đích thực dụng cuối cùng là người bạn.
